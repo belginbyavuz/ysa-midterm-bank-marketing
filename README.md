@@ -5,11 +5,15 @@ Bu depo, **Yapay Sinir Ağları** dersi kapsamında hazırlanan ara sınav proje
 ## Proje Özeti
 Projede 12 deneylik yapılandırma (`config.json`) üzerinden modelleme ve karşılaştırma adımları yürütülmüş, iç içe çapraz doğrulama ve nihai test süreçleri uygulanmış, elde edilen görseller, sonuçlar ve teknik rapor tek bir akışta bir araya getirilmiştir.
 
+## Proje Akış Diyagramı
+![MLP Modelleme ve Değerlendirme Akış Diyagramı](tumsurec_akis_16x9.png)
+
 ## Depo Yapısı
 * `eda.ipynb`: Keşifsel veri analizi (EDA) ve EDA sonrası üretilen görsellerin hazırlanması
 * `nestedcv.ipynb`: İç içe çapraz doğrulama (Nested CV) ve ilgili çıktıların üretilmesi
 * `finaltest.ipynb`: Nihai test değerlendirmesi ve sonuç dosyalarının oluşturulması
 * `config.json`: 12 deneylik konfigürasyon dosyası
+* `tumsurec_akis_16x9.png`: Tüm modelleme ve değerlendirme sürecinin yatay akış diyagramı
 * `Yapay_Sinir_Aglari_MLP_Teknik_Rapor.pdf`: Projenin teknik raporu
 * `figures/`: EDA, Nested CV ve nihai test sonrası oluşan grafik ve görseller
 * `results/`: Deney ve çalıştırma sonuç dosyaları
