@@ -1,0 +1,9 @@
+Metric,LogReg_Test_Score,A2_Test_Score
+PR_AUC,0.3697,0.3721
+ROC_AUC,0.7125,0.7254
+F1_Score,0.3307,0.3265
+Balanced_Accuracy,0.6502,0.6604
+Precision,0.2561,0.2353
+Recall,0.4667,0.5333
+Specificity,0.8338,0.7875
+Brier_Score,0.1771,0.1898

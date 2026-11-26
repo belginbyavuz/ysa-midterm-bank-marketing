@@ -1,0 +1,5 @@
+Katman,Aktivasyon / İşlem,Nöron Sayısı,Ağırlık (W),Bias (b),Toplam Parametre
+Girdi Katmanı (Input),-,54,0,0,0
+Gizli Katman 1 (Linear),tanh,128,6912,128,7040
+Gizli Katman 2 (Linear),tanh,64,8192,64,8256
+Çıkış Katmanı (Linear Logit),BCEWithLogitsLoss (Sigmoid),1,64,1,65
